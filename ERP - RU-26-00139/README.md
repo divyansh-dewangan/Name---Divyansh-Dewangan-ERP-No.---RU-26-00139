@@ -94,7 +94,7 @@ The website files should be organized in suitable folders, uploaded to GitHub, a
 
 Implementation: [Unit - 5](Unit%20-%205/)
 
-**Live Netlify URL:** [https://deluxe-cendol-86cb58.netlify.app/](https://deluxe-cendol-86cb58.netlify.app/)
+**Live Netlify URL:** [[https://deluxe-cendol-86cb58.netlify.app/](https://deluxe-cendol-86cb58.netlify.app/)](https://deluxe-cendol-86cb58.netlify.app)
 
 <img width="1079" height="1867" alt="Output - Portfolio" src="https://github.com/user-attachments/assets/cfcba0f0-871e-496a-8add-33d2f56113af" />
 
