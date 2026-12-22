@@ -30,6 +30,9 @@ Create a basic personal profile webpage that includes:
 
 Implementation: [Unit - 1](Unit%20-%201/)
 
+<img width="917" height="1277" alt="Output - Personal Profile (U-1)" src="https://github.com/user-attachments/assets/9f901825-65cd-47ec-b9c5-58333d9cc414" />
+
+
 ## Practical 2 – Unit 2: HTML5 Web Page Development
 
 Create an online event registration page with:
@@ -42,6 +45,9 @@ Create an online event registration page with:
 - Suitable input types, labels, and required validation
 
 Implementation: [Unit - 2](Unit%20-%202/)
+
+<img width="1067" height="1012" alt="Output - Tech-Fest Event Registration (Unit-2)" src="https://github.com/user-attachments/assets/08ba68b3-f88a-4d66-a049-c7b0c8b6fc9f" />
+
 
 ## Practical 3 – Unit 3: CSS
 
@@ -56,6 +62,9 @@ Design a responsive student information card that:
 
 Implementation: [Unit - 3](Unit%20-%203/)
 
+<img width="631" height="907" alt="Output - Student Information Card (Unit-3)" src="https://github.com/user-attachments/assets/1c3a5bd7-36e8-4f99-8d3e-d192ae58f40e" />
+
+
 ## Practical 4 – Unit 4: JavaScript Fundamentals
 
 Create an interactive simple calculator that:
@@ -68,6 +77,9 @@ Create an interactive simple calculator that:
 - Displays the calculated result using DOM methods
 
 Implementation: [Unit - 4](Unit%20-%204/)
+
+<img width="418" height="581" alt="Output - simple calculator" src="https://github.com/user-attachments/assets/ac6f37b8-207f-464b-9b87-51ae863fc7a0" />
+
 
 ## Practical 5 – Unit 5: Web Hosting and Deployment
 
@@ -82,18 +94,14 @@ The website files should be organized in suitable folders, uploaded to GitHub, a
 
 Implementation: [Unit - 5](Unit%20-%205/)
 
-## GitHub Pages
-
-1. Open the repository's **Settings**.
-2. Select **Pages** under **Code and automation**.
-3. Choose **Deploy from a branch**.
-4. Select the main branch and the repository root.
-5. Save and wait for GitHub Pages to publish the site.
-6. Add the published URL here:
-
 **Live Netlify URL:** [https://deluxe-cendol-86cb58.netlify.app/](https://deluxe-cendol-86cb58.netlify.app/)
 
-If [Unit - 5/portfolio .html](Unit%20-%205/portfolio%20.html) is the intended entry page, GitHub Pages will not open it automatically unless it is named `index.html` or a link to it is provided from the repository root.
+<img width="1079" height="1867" alt="Output - Portfolio" src="https://github.com/user-attachments/assets/cfcba0f0-871e-496a-8add-33d2f56113af" />
+
+
+
+
+
 
 
 ## Technologies Used
