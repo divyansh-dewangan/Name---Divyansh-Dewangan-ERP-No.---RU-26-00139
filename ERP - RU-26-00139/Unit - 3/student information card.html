@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student information card for Divyansh Dewangan">
+  <title>Divyansh Dewangan | Student Card</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../shared/animations.css">
+  <script src="../shared/animations.js" defer></script>
+</head>
+<body>
+  <input class="theme-toggle" type="checkbox" id="theme-toggle" aria-label="Toggle dark mode">
+  <main class="page">
+    <article class="student-card">
+      <header class="card-cover">
+        <div class="cover-actions">
+          <span class="status"><i></i> Student</span>
+          <label class="icon-button" for="theme-toggle" title="Toggle dark mode">◐</label>
+        </div>
+        <div class="identity">
+          <img src="profile.png" alt="Portrait of Divyansh Dewangan">
+          <div>
+            <p>Student profile</p>
+            <h1>Divyansh Dewangan</h1>
+          </div>
+        </div>
+      </header>
+
+      <div class="card-body">
+        <details class="student-profile-details">
+          <summary class="profile-button">
+            <span>Student Profile</span>
+            <span class="menu-icon" aria-hidden="true">
+              <i></i>
+              <i></i>
+              <i></i>
+            </span>
+          </summary>
+
+          <section id="student-profile" class="student-profile" aria-labelledby="student-profile-title">
+            <h2 id="student-profile-title">Student profile</h2>
+            <p class="profile-summary">Academic and contact profile</p>
+            <dl>
+              <div>
+                <dt>Name</dt>
+                <dd>Divyansh Dewangan</dd>
+              </div>
+              <div>
+                <dt>Roll number</dt>
+                <dd>ERP- RU-26-00139</dd>
+              </div>
+              <div>
+                <dt>Program</dt>
+                <dd>B.Tech CSE (AI/ML)</dd>
+              </div>
+              <div>
+                <dt>University</dt>
+                <dd>Rungta International Skills University</dd>
+              </div>
+            </dl>
+          </section>
+        </details>
+
+        <section class="quick-info" aria-label="Student details">
+          <div>
+            <span>Course</span>
+            <strong>B.Tech CSE (AI/ML)</strong>
+          </div>
+          <div>
+            <span>Section</span>
+            <strong>1G</strong>
+          </div>
+          <div>
+            <span>Session</span>
+            <strong>2026–30</strong>
+          </div>
+        </section>
+
+        <section class="about">
+          <h2>About</h2>
+          <p>Curious technology student interested in web development, Python and artificial intelligence.</p>
+        </section>
+
+        <section class="interests" aria-label="Areas of interest">
+          <span>AI - ML</span>
+          <span>Web Development</span>
+          <span>Python</span>
+        </section>
+
+        <input class="details-toggle" type="checkbox" id="details-toggle">
+        <div class="actions">
+          <label class="primary" for="details-toggle">
+            <span class="show-text">Show university</span>
+            <span class="hide-text">Hide university</span>
+          </label>
+        </div>
+        <p class="university">Rungta International Skills University, Bhilai</p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
