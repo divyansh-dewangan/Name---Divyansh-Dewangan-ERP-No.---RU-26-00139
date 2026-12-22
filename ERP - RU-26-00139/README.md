@@ -1,3 +1,23 @@
+
+# RU Web Development Practicals
+
+![Status](https://img.shields.io/badge/STATUS-LIVE%20%26%20VERIFIED-2ea043?style=for-the-badge)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Netlify](https://img.shields.io/badge/HOSTED%20ON-NETLIFY-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://deluxe-cendol-86cb58.netlify.app/)
+[![GitHub Pages](https://img.shields.io/badge/GITHUB-PAGES-181717?style=for-the-badge&logo=github&logoColor=white)](#live-portfolio)
+
+![University](https://img.shields.io/badge/RUNGTA%20INTERNATIONAL%20SKILLS%20UNIVERSITY-111827?style=for-the-badge)
+![Course](https://img.shields.io/badge/CSE%20AI%20%26%20ML-2563eb?style=for-the-badge)
+
+A structured, multi-module front-end engineering repository containing five independent Web Development practicals and a unified navigation hub, built for **Rungta International Skills University** (B.Tech CSE — AI & ML).
+
+
+
+
+
+
 # Web Development Laboratory Practicals
 
 **Student:** Divyansh Dewangan  
