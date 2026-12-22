@@ -95,24 +95,6 @@ Implementation: [Unit - 5](Unit%20-%205/)
 
 If [Unit - 5/portfolio .html](Unit%20-%205/portfolio%20.html) is the intended entry page, GitHub Pages will not open it automatically unless it is named `index.html` or a link to it is provided from the repository root.
 
-## How to Run Locally
-
-1. Download or clone this repository.
-2. Open a unit folder.
-3. Open its HTML file in a web browser.
-4. Keep supporting CSS, JavaScript, image, and JSON files in their unit folders.
-
-## Submission Checklist
-
-- [ ] Practical 1 from Unit 1 completed
-- [ ] Practical 2 from Unit 2 completed
-- [ ] Practical 3 from Unit 3 completed
-- [ ] Practical 4 from Unit 4 completed
-- [ ] Practical 5 from Unit 5 completed
-- [ ] Source files uploaded to GitHub
-- [ ] Public GitHub repository link prepared
-- [ ] Portfolio deployed and tested with GitHub Pages
-- [ ] Published and public GitHub Pages URL added above
 
 ## Technologies Used
 
