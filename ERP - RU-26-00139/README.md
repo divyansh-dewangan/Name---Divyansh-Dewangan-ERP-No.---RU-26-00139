@@ -98,7 +98,8 @@ Create an interactive simple calculator that:
 
 Implementation: [Unit - 4](Unit%20-%204/)
 
-<img width="418" height="581" alt="Output - simple calculator" src="https://github.com/user-attachments/assets/ac6f37b8-207f-464b-9b87-51ae863fc7a0" />
+<img width="411" height="586" alt="Output - simple calculator" src="https://github.com/user-attachments/assets/0850266f-6e5b-4234-971f-eca55dbeff57" />
+
 
 
 ## Practical 5 – Unit 5: Web Hosting and Deployment
